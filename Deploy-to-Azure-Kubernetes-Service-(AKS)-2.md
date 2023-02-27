@@ -154,7 +154,7 @@ kubectl apply -f .\local-cm.yaml
 ```
 The above command will set the proxy-buffer size to `128k` which is required by the identity service.
 
-## Install eShopOnContainers Using Helm
+## Install KARN Using Waypoint And Helm
 
 Go to the **deploy/k8s/helm** folder in your local copy of the eShopOnContainers repo.
 
