@@ -2,10 +2,8 @@
 
 - [Overview](#overview)
 - [EventBus](#eventbus)
-- [gRPC](#grpc)
 - [API Gateways](#api-gateways)
 - [Internal architectural patterns](#internal-architectural-patterns)
-- [Database servers](#database-servers)
 - [More on-line details and guidance](#more-on-line-details-and-guidance)
 
 ## Overview
