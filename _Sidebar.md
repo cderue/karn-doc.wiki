@@ -9,9 +9,6 @@
 - Development setup
   - [Windows](Windows-setup)
   - [Mac](Mac-setup)
-- [Databases & containers](Databases-and-containers)
-
-#### [FREQUENT ERRORS](Frequent-errors)
 
 ### Explore
 
