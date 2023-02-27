@@ -17,7 +17,6 @@
 ### Explore
 
 - [Architecture](Architecture)
-  - [BFF implementation](BFF-implementation)
   - [Code Flow](Code-Flow)
 - [Application](Explore-the-application)
 - [Code](Explore-the-code)
