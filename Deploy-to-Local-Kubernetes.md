@@ -2,7 +2,6 @@
 > **CONTENT**
 
 - [Specifications](#Specifications)
-- [Previous Versions](#Previous-Versions)
 - [Install Docker Desktop](#Install-Docker-Desktop)
 - [Enable Kubernetes](#enable-kubernetes)
 - [Install Helm](#install-helm)  
