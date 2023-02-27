@@ -2,7 +2,7 @@
 
 You'll find here a lot of complementary information about KARN.
 
-Special thanks to Microsoft for the [eShopOnContainers repo wiki](https://github.com/dotnet-architecture/eShopOnContainers/wiki) that inspired this wiki structure. 
+Special thanks to Microsoft for the [eShopOnContainers repo wiki](https://github.com/dotnet-architecture/eShopOnContainers/wiki) that inspired the KARN wiki structure. 
 
 These are the main sections in the wiki that you can always access from the sidebar to the right:
 
@@ -10,9 +10,9 @@ These are the main sections in the wiki that you can always access from the side
 
 Information about setting up your development environment, including:
 
-- [System requirements](System-requirements) and setup steps for
+- [System requirements](System-requirements) and setup steps for:
 
-  - [Windows](Windows-setup) and
+  - [Windows](Windows-setup)
   - [Mac](Mac-setup)
 
 - [Frequent errors](Frequent-errors)
