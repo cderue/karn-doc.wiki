@@ -10,7 +10,7 @@
 - [Create The Kubernetes Cluster in AKS](#create-the-kubernetes-cluster-in-aks)
 - [Configure Kubectl](#Configure-Kubectl)
 - [Install Helm](#install-helm)
-- [Install NGINX Ingress Controller](#Install-NGINX-Ingress-Controller)
+- [Install Traefik Kubernetes Ingress](#Install-Traefik-Kubernetes-Ingress)
 - [Install KARN Using Waypoint and Helm](#Install-KARN-Using-Waypoint-and-Helm)
   - [Deploy Public Images From DockerHub](#Deploy-Public-Images-From-DockerHub)
   - [Deploy Your Local Images](#deploy-your-local-images)  
@@ -39,8 +39,8 @@ We have upgraded K8s scripts to work on the latest versions of *Kubernetes* with
 | Kubernetes Version       | 1.21.7  |
 | Kubernetes-Dashboard     | 2.0      |
 | Helm                     | 3.8.0    |
-| Nginx Ingress controller | 1.1.1     |
-| Nginx                    | 4.0.15     |
+| Traefik Ingress controller |     |
+| Traefik                    |     |
 
 ## Pre-Requisites
 
@@ -134,13 +134,13 @@ kubectl config get-contexts
 
 Please note, `helm 3` onwards **Tiller Server** component has been removed. So you wouldn't need to install client and server separately.
 
-## Install NGINX Ingress Controller
+## Install Traefik Kubernetes Ingress
 
-[Ingress](https://kubernetes.io/docs/concepts/services-networking/ingress/) is an API object that allows access to your clustered services from the outside. It's like a reverse proxy, that can handle load balancing, TLS, virtual hosting and the like.
+[Ingress](https://kubernetes.io/docs/concepts/services-networking/ingress/) is an API object that allows access to your clustered services from the outside. It's like a reverse proxy, that can handle load balancing, TLS, virtual hosting, and the like.
 
-[NGINX](https://github.com/kubernetes/ingress-nginx/blob/master/README.md) is the Ingress controller used for eShopOnContainers.
+[Traefik Kubernetes Ingress](https://doc.traefik.io/traefik/providers/kubernetes-ingress/) is the Ingress controller used for KARN.
 
-To install the NGINX Ingress controller, run the following command:
+To install the Traefik Ingress controller, run the following command:
 
 ```powershell
 kubectl apply -f https://raw.githubusercontent.com/kubernetes/ingress-nginx/controller-v1.1.1/deploy/static/provider/cloud/deploy.yaml
