@@ -1,7 +1,6 @@
 ### KARN
 
 - [Home](Home)
-- [Release notes](Release-notes)
 - [Roadmap](Roadmap)
 
 ### Getting started
