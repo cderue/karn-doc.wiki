@@ -15,8 +15,6 @@ Information about setting up your development environment, including:
   - [Windows](Windows-setup)
   - [Mac](Mac-setup)
 
-- [Frequent errors](Frequent-errors)
-
 ## Explore
 
 Information and details to help you get to know KARN from these points of view:
