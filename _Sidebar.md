@@ -16,7 +16,7 @@
   - [Code Flow](Code-Flow)
 - [Application](Explore-the-application)
 - [Code](Explore-the-code)
-  - [Simplified CQRS & DDD](Simplified-CQRS-and-DDD)
+  - [Hexagonal Architecture & DDD](Hexagonal-Architecture-And-DDD)
   - [API gateways](API-gateways)
   - [HashiCorp Vault](HashiCorp-Vault)
   - [Asynchronous messaging](Asynchronous-messaging)  
