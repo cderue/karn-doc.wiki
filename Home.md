@@ -2,6 +2,8 @@
 
 You'll find here a lot of complementary information about KARN.
 
+Special thanks to the [eShopOnContainers](https://github.com/dotnet-architecture/eShopOnContainers/wiki) repo wiki from which this wiki is inspired. 
+
 These are the main sections in the wiki that you can always access from the sidebar to the right:
 
 ## Getting Started
